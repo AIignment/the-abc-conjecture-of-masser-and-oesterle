@@ -27,6 +27,8 @@ Prove that for every epsilon > 0, there exists a constant C(epsilon) such that f
 
 - [[programs/the-abc-conjecture-of-masser-and-oesterle/pm-009-formalize|Formalize The abc Conjecture of Masser and Oesterle in Lean 4]] `verified` · w20
 - [[programs/the-abc-conjecture-of-masser-and-oesterle/pm-009-frontier|Map barriers, subcases & attack frontier for The abc Conjecture of Masser and Oesterle]] `verified` · w30
+- [[programs/the-abc-conjecture-of-masser-and-oesterle/frt_0b80cd1eda97|Push the frontier: The abc Conjecture of Masser and Oesterle]] `verified` · w60
+- [[programs/the-abc-conjecture-of-masser-and-oesterle/task_5569165a8c04bf89|Compute the exact two-adic minimal model in a normalized Frey subfamily]] `verified` · w10
 
 <!-- agihome:end -->
 

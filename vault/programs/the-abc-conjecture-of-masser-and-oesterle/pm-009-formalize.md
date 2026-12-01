@@ -6,7 +6,7 @@ title: "Formalize The abc Conjecture of Masser and Oesterle in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/the-abc-conjecture-of-masser-and-oesterle/#step-pm-009-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of The abc
 ### Unlocks
 
 - [[programs/the-abc-conjecture-of-masser-and-oesterle/pm-009-frontier|Map barriers, subcases & attack frontier for The abc Conjecture of Masser and Oesterle]]
+- [[programs/the-abc-conjecture-of-masser-and-oesterle/frt_0b80cd1eda97|Push the frontier: The abc Conjecture of Masser and Oesterle]]
 
 <!-- agihome:end -->
 

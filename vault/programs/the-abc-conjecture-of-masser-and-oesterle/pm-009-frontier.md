@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for The abc Conjecture of Masse
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/the-abc-conjecture-of-masser-and-oesterle/#step-pm-009-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/the-abc-conjecture-of-masser-and-oesterle/pm-009-formalize|Formalize The abc Conjecture of Masser and Oesterle in Lean 4]]
+
+### Unlocks
+
+- [[programs/the-abc-conjecture-of-masser-and-oesterle/frt_0b80cd1eda97|Push the frontier: The abc Conjecture of Masser and Oesterle]]
 
 <!-- agihome:end -->
 
